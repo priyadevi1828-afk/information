@@ -1,0 +1,59 @@
+# Power BI MCQ Quiz in Python
+
+# Questions Dictionary
+questions = {
+    "1. What is Power BI primarily used for?": {
+        "a": "Web Development",
+        "b": "Business Intelligence and Data Visualization",
+        "c": "Mobile App Development",
+        "d": "Graphic Design",
+        "answer": "b"
+    },
+    "2. Which language is mainly used for data modeling in Power BI?": {
+        "a": "SQL",
+        "b": "Python",
+        "c": "DAX",
+        "d": "R",
+        "answer": "c"
+    },
+    "3. Which of the following is NOT a component of Power BI?": {
+        "a": "Power BI Desktop",
+        "b": "Power BI Mobile",
+        "c": "Power BI Services",
+        "d": "PowerPoint BI",
+        "answer": "d"
+    },
+    "4. How can data be refreshed automatically in Power BI Service?": {
+        "a": "Manual export",
+        "b": "Data Gateway",
+        "c": "Saving file",
+        "d": "None of the above",
+        "answer": "b"
+    },
+    "5. What file extension does Power BI Desktop use?": {
+        "a": ".pbix",
+        "b": ".pbi",
+        "c": ".xlsx",
+        "d": ".bi",
+        "answer": "a"
+    }
+}
+
+# Score tracking
+score = 0
+
+# Loop through questions
+for q, options in questions.items():
+    print("\n" + q)
+    for key in ['a', 'b', 'c', 'd']:
+        print(f"  {key}. {options[key]}")
+    
+    user_answer = input("Your answer (a/b/c/d): ").lower()
+
+    if user_answer == options["answer"]:
+        print("✅ Correct!")
+        score += 1
+    else:
+        print(f"❌ Incorrect! The correct answer was '{options['answer']}'.")
+        
+print(f"\n🎓 Your final score: {score} out of {len(questions)}")
